@@ -31,12 +31,10 @@ __굵게쓰기(Bold)__
 
 ---
 
-
-> 인용
-> UUID 32개 16진수 + 4개 하이픈 = 총 36개 / 16옥탯
-> 8 - 4 - 4 - 4 - 12 구조
-> /etc/fstab 에 있다
-> debian10에서 초기 생성값은 UUID v4(랜덤)
+> UUID 32개 16진수 + 4개 하이픈 = 총 36개 / 16옥탯</br>
+> 8 - 4 - 4 - 4 - 12 구조</br>
+> /etc/fstab 에 있다</br>
+> debian10에서 초기 생성값은 UUID v4(랜덤)</br>
 
 - You can use a minus sign for a bullet
 
