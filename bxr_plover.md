@@ -10,39 +10,15 @@ Blue X-ray Plover
 *&#35;Web&#35;*<br> Tomcat <br>Web/WAS 9.0.21 <br><br>
 *&#35;Administrator&#35;*<br>Web Console
 
-_기울여쓰기(Italic)_
-__굵게쓰기(Bold)__
-
-
-* 인라인 링크 [Bxr_Plover](https://github.com/joeunins/bxr_plover/tree/master/src).
-* 참조 링크 [Google] [1].
-* 읽기 편한 링크 [Yahoo!].
+* [Bxr_Plover](https://github.com/joeuninsrnd/bxr_plover).
+* [Bxr_Plover](https://joeuninsrnd.tistory.com).
+* [Bxr_Plover](https://joeuninsrnd.github.io).
+* 참조 링크 [Bxr_Plover] [1].
+* 읽기 편한 링크 [Bxr_Plover!].
 
 [1]: http://www.google.com/
 [yahoo!]: http://www.yahoo.com/
 
-
-![Valid XHTML](http://w3.org/Icons/valid-xhtml10).
-
-1. https -> http
-2. www -> dl
-3. ?m -> 삭제 
-
-
----
-
-> UUID 32개 16진수 + 4개 하이픈 = 총 36개 / 16옥탯</br>
-> 8 - 4 - 4 - 4 - 12 구조</br>
-> /etc/fstab 에 있다</br>
-> debian10에서 초기 생성값은 UUID v4(랜덤)</br>
-
-- You can use a minus sign for a bullet
-
-
-1. 숫자 리스트 아래
-    - 인덴트용 공백 4개를 넣었더니 또다시 리스트가
-        * 공백이 8개면 한단계 더 아래!
-    - 공백을 4개 넣으면 한단계 위로!
 
 <br><br>
 <a name='move'>동일 문서 내인 이 곳으로 이동하였습니다.</a>
