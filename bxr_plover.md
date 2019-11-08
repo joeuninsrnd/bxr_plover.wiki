@@ -10,9 +10,9 @@ Blue X-ray Plover
 *&#35;Web&#35;*<br> Tomcat <br>Web/WAS 9.0.21 <br><br>
 *&#35;Administrator&#35;*<br>Web Console
 
-* [Bxr_Plover](https://github.com/joeuninsrnd/bxr_plover).
-* [Bxr_Plover](https://joeuninsrnd.tistory.com).
-* [Bxr_Plover](https://joeuninsrnd.github.io).
+* [Github](https://github.com/joeuninsrnd/bxr_plover).
+* [블로그](https://joeuninsrnd.tistory.com).
+* [Github.io](https://joeuninsrnd.github.io).
 * 참조 링크 [Bxr_Plover] [1].
 * 읽기 편한 링크 [Bxr_Plover!].
 
