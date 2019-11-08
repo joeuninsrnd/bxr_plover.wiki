@@ -13,12 +13,6 @@ Blue X-ray Plover
 * [Github](https://github.com/joeuninsrnd/bxr_plover).
 * [블로그](https://joeuninsrnd.tistory.com).
 * [Github.io](https://joeuninsrnd.github.io).
-* 참조 링크 [Bxr_Plover] [1].
-* 읽기 편한 링크 [Bxr_Plover!].
-
-[1]: http://www.google.com/
-[yahoo!]: http://www.yahoo.com/
-
 
 <br><br>
 <a name='move'>동일 문서 내인 이 곳으로 이동하였습니다.</a>
